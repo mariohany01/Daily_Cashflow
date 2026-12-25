@@ -1,0 +1,595 @@
+﻿Date,Time,Type,Expense,Income,Fee,Account,To account,Category,Subcategory,Description
+7/2/2026,13:42,opening,,16640.42,,Visa,,Start,Opening balance,All i have on VISA
+7/2/2026,13:42,opening,,25,,Pocket,,Start,Opening balance,All I have on Cash
+7/2/2026,17:33,transfer,200,,5,Visa,Pocket,Transfer,Visa to Pocket,
+7/2/2026,17:34,expense,180,,,Pocket,,Food,Drinks & bar,Whiskey
+7/2/2026,17:55,expense,61.7,,,Visa,,Transport,Other rides,Uber
+7/2/2026,17:55,expense,75,,,Visa,,Food,Groceries & snacks,Redbull
+7/2/2026,19:12,expense,140,,,Visa,,Food,Coffee & cafes,Cokkies
+7/2/2026,19:12,expense,30,,,Pocket,,Food,Coffee & cafes,Water
+7/3/2026,1:36,expense,70.5,,,Visa,,Transport,Other rides,Uber
+7/3/2026,1:37,expense,55.97,,,Visa,,Transport,Other rides,Uber
+7/3/2026,1:37,expense,140.5,,,Visa,,Transport,Other rides,Uber
+7/3/2026,1:38,expense,50,,,Visa,,Food,Groceries & snacks,Chipsy w mayya
+7/3/2026,1:38,expense,23,,,Visa,,Food,Groceries & snacks,Sour w mayya
+7/3/2026,8:32,income,,200,,Pocket,,Income,From family,Khadt 200 men Mama keda
+7/3/2026,8:33,expense,20,,,Pocket,,Transport,To work,Home zweil
+7/3/2026,8:33,expense,5,,,Pocket,,Food,Groceries & snacks,Water
+7/3/2026,12:35,expense,10,,,Pocket,,Transport,To work,Bawaba rab3a so2 gomla
+7/3/2026,12:48,expense,10,,,Pocket,,Transport,To work,So2 el gomla home
+7/4/2026,13:37,expense,3500,,,Visa,,Giving & family,3shour,Awel bkoor (1-4)
+7/4/2026,21:07,expense,250,,,Visa,,Fun,Hobbies & music,Ukulele Strings
+7/4/2026,22:07,expense,195,,,Visa,,Personal,Toiletries,Listrine
+7/4/2026,22:16,expense,10,,,Pocket,,Transport,Car & fuel,kartet 3arabeya ma3a tony
+7/5/2026,12:28,expense,445.5,,,Visa,,Bills,Mama mobile,Ghayarha men others le subscriptions w hot mobile mama bill
+7/5/2026,15:23,expense,35,,,Pocket,,Fun,Games & PlayStation,PS david
+7/5/2026,15:28,expense,24.5,,,Visa,,Other,Bank fees,Flos Ta7weil
+7/6/2026,7:56,transfer,400,,,Visa,Pocket,Transfer,Visa to Pocket,Men jean Ba3d ma hawelt le mama
+7/6/2026,8:14,expense,35,,,Pocket,,Food,Groceries & snacks,Akl lel shoghl
+7/6/2026,8:15,expense,10,,,Pocket,,Transport,To work,Haram wahat
+7/6/2026,8:27,expense,5,,,Pocket,,Transport,To work,Wahaat zweil
+7/7/2026,0:11,expense,1201.2,,,Visa,,Fun,Games & PlayStation,Assassin's creed Black Flag
+7/7/2026,8:21,expense,9,,,Pocket,,Transport,To work,Haram wahat
+7/7/2026,19:01,expense,10,,,Pocket,,Transport,To work,Zweil haram
+7/8/2026,8:32,expense,10,,,Pocket,,Transport,To work,Haram wahat
+7/8/2026,8:46,expense,8,,,Pocket,,Transport,To work,Wahat zweil
+7/8/2026,20:50,expense,10,,,Pocket,,Transport,To work,Bawaba 4 wahaat
+7/8/2026,21:07,expense,10,,,Pocket,,Transport,To work,Wahat haram
+7/9/2026,9:26,expense,22,,,Pocket,,Transport,To work,Haram da2ere
+7/9/2026,10:03,expense,8,,,Pocket,,Transport,To work,Da2ere carrefore
+7/9/2026,23:17,expense,10,,,Pocket,,Transport,To work,Bawaba rab3a so2 el gomla
+7/9/2026,23:36,expense,9,,,Pocket,,Transport,To work,Wahat haram
+7/10/2026,9:03,expense,10,,,Pocket,,Transport,To work,Haram wahat
+7/10/2026,10:04,expense,8,,,Pocket,,Transport,To work,Wahat zweil
+7/10/2026,17:52,expense,10,,,Pocket,,Transport,To work,Zweil so2 elbgomla
+7/10/2026,18:18,expense,10,,,Pocket,,Transport,To work,So2 el gomla haram city
+7/13/2026,0:58,expense,150,,,Pocket,,Personal,Haircut & grooming,7ela2a
+7/13/2026,0:59,transfer,50,,,Pocket,Visa,Transfer,Pocket to Visa,
+7/13/2026,8:15,expense,22,,,Pocket,,Transport,To work,Haram city zahra2
+7/13/2026,9:13,expense,13,,,Pocket,,Transport,To work,Da2ere gas
+7/13/2026,9:32,expense,11,,,Pocket,,Transport,To work,Gas office
+7/13/2026,18:20,expense,20,,,Pocket,,Transport,To work,Gas ramses
+7/13/2026,20:24,expense,29,,,Pocket,,Food,Groceries & snacks,Mayya
+7/14/2026,0:00,transfer,0,,,Visa,Pocket,Transfer,Visa to Pocket,
+7/14/2026,7:59,income,,200,,Pocket,,Income,From family,
+7/14/2026,8:00,expense,83.45,,,Visa,,Study & work,Office expenses,Laban ll maktab
+7/14/2026,9:05,expense,46,,,Pocket,,Transport,To work,Mwaslat el sobh
+7/14/2026,11:50,expense,35,,,Visa,,Personal,Pharmacy & health,Dimra
+7/14/2026,14:47,expense,9,,,Pocket,,Transport,To work,Sades hosary
+7/14/2026,14:48,expense,20,,,Pocket,,Food,Groceries & snacks,Water
+7/14/2026,15:15,expense,100,,,Visa,,Personal,Clothes & accessories,Taslee7 sa3a
+7/14/2026,15:15,expense,80.5,,,Visa,,Fun,Hobbies & music,Hagarein lel ukulele
+7/14/2026,15:45,expense,20,,,Pocket,,Transport,To work,Hosary wahaat
+7/14/2026,16:16,expense,20,,,Pocket,,Giving & family,Home & parents,Ghayarha le hagat ll beit - gebt 3eish
+7/15/2026,8:44,expense,34,,,Pocket,,Transport,To work,Haram ciry zahra2
+7/15/2026,9:17,expense,11,,,Pocket,,Transport,To work,Gas work
+7/15/2026,10:33,transfer,300,,5,Visa,Pocket,Transfer,Visa to Pocket,
+7/15/2026,13:56,expense,10,,,Pocket,,Transport,To work,Office Gas
+7/15/2026,14:47,expense,17,,,Pocket,,Transport,To work,Gas ramses
+7/15/2026,15:14,expense,25,,,Pocket,,Transport,To work,Ramses sades
+7/15/2026,16:50,expense,79.94,,,Visa,,Transport,To work,Uber sades to shahin
+7/15/2026,17:36,expense,9,,,Pocket,,Transport,To work,Sades hosary
+7/15/2026,18:03,expense,6,,,Pocket,,Food,Groceries & snacks,Water
+7/15/2026,18:22,expense,34,,,Pocket,,Food,Groceries & snacks,Pepsi leya ana w ameer
+7/15/2026,18:23,expense,190,,,Visa,,Food,Eating out,Captain burger me and ameer
+7/15/2026,21:57,expense,45.59,,,Visa,,Transport,Other rides,Scotter uber lel kenesa
+7/15/2026,21:57,expense,10,,,Pocket,,Transport,Other rides,Motamayez so2 el gomla
+7/15/2026,22:14,expense,10,,,Pocket,,Transport,Other rides,Dakhel haram city
+7/16/2026,9:03,expense,10,,,Pocket,,Transport,To work,Haram esm
+7/16/2026,9:07,expense,7,,,Pocket,,Transport,To work,Esm seneyet l wahat
+7/16/2026,15:30,expense,12,,,Pocket,,Transport,To work,Juhaina so2 el gomla
+7/16/2026,15:37,expense,7,,,Pocket,,Food,Groceries & snacks,Water
+7/16/2026,15:57,expense,9,,,Pocket,,Transport,To work,Soo2 haram city
+7/17/2026,20:15,expense,18.5,,,Visa,,Fun,Games & PlayStation,Minecraft
+7/17/2026,23:10,expense,50.5,,,Visa,,Food,Eating out,Hawawshy
+7/17/2026,23:24,expense,10,,,Pocket,,Food,Eating out,Le tony
+7/17/2026,23:25,expense,90,,,Pocket,,Food,Eating out,Honey cake
+7/17/2026,23:27,expense,-70,,,Visa,,Food,Eating out,Flos men tony w ameer
+7/18/2026,0:49,expense,40,,,Visa,,Food,Coffee & cafes,Pepsi maya
+7/19/2026,11:10,transfer,2000,,,Visa,Pocket,Transfer,Visa to Pocket,
+7/19/2026,11:11,expense,450,,,Pocket,,Food,Eating out,Akl sa3et el 3aza
+7/19/2026,22:45,expense,400,,,Pocket,,Giving & family,Lent or paid for someone,Flos le ozo
+7/19/2026,22:46,expense,48,,,Pocket,,Personal,Pharmacy & health,Dawa w zabady
+7/21/2026,9:35,expense,22,,,Pocket,,Transport,To work,Haram zahra2
+7/21/2026,10:18,expense,13,,,Pocket,,Transport,To work,Gas maktab
+7/21/2026,10:19,expense,11,,,Pocket,,Transport,To work,Gas maktab
+7/21/2026,15:29,expense,75.5,,,Visa,,Food,Eating out,Akl el mktab
+7/21/2026,15:43,income,,164,,Visa,,Income,Paid back to me,Milk bottles men el sherka
+7/21/2026,19:16,expense,23,,,Pocket,,Transport,To work,Gas zahraa2
+7/22/2026,9:14,expense,10,,,Pocket,,Transport,To work,Haram wahaat
+7/22/2026,9:29,expense,7,,,Pocket,,Transport,To work,Wahat zweil
+7/22/2026,16:33,expense,10,,,Pocket,,Transport,To work,Bawaba 4 so2 gomla
+7/22/2026,17:03,expense,9,,,Pocket,,Transport,To work,Wahat jaram city
+7/22/2026,22:18,expense,330,,,Pocket,,Food,Coffee & cafes,Noura
+7/22/2026,22:23,expense,175,,,Visa,,Food,Groceries & snacks,Hagat leya ana w noura
+7/22/2026,22:23,expense,84,,,Pocket,,Transport,Other rides,Uber melanite
+7/22/2026,22:24,expense,7,,,Pocket,,Transport,Other rides,Mela haramcity
+7/22/2026,22:37,expense,10,,,Pocket,,Transport,Other rides,Wahat haram
+7/24/2026,13:18,expense,9,,,Pocket,,Transport,Other rides,haram wahat
+7/24/2026,13:39,expense,10,,,Pocket,,Transport,Other rides,Haram city motmayez
+7/24/2026,17:01,expense,10,,,Pocket,,Transport,Other rides,Wahat haram
+7/24/2026,21:54,expense,25.5,,,Visa,,Food,Groceries & snacks,Fino
+7/25/2026,11:48,transfer,170,,,Pocket,Visa,Transfer,Pocket to Visa,
+7/25/2026,11:48,expense,90,,,Pocket,,Food,Groceries & snacks,Redbulll w mayaa le doma
+7/25/2026,16:34,expense,212,,,Pocket,,Other,Unknown money,Dk where did they go
+7/25/2026,16:35,expense,6,,,Visa,,Other,Bank fees,Ta7welat Visa
+7/25/2026,16:40,expense,144.2,,,Visa,,Bills,Apps & subscriptions,
+7/25/2026,22:10,expense,7,,,Pocket,,Food,Groceries & snacks,Water
+7/26/2026,8:16,expense,46,,,Pocket,,Transport,To work,Haram city tagamo3
+7/26/2026,18:48,expense,37,,,Pocket,,Transport,To work,Back home
+7/27/2026,8:55,expense,47,,,Pocket,,Transport,To work,Road to work
+7/27/2026,13:56,expense,35,,,Visa,,Bills,Apps & subscriptions,Get contact
+7/27/2026,13:57,expense,42.5,,,Visa,,Food,Groceries & snacks,Hagat leya ana w kiro
+7/27/2026,20:24,transfer,200,,5,Visa,Pocket,Transfer,Visa to Pocket,
+7/27/2026,20:25,expense,60,,,Pocket,,Transport,To work,Back home
+7/28/2026,9:55,expense,67,,,Pocket,,Transport,To work,Way to work
+7/28/2026,17:35,expense,32,,,Pocket,,Transport,To work,Back Home
+7/28/2026,19:10,expense,46,,,Visa,,Food,Groceries & snacks,Pepsi
+7/29/2026,9:26,expense,165.71,,,Visa,,Transport,Other rides,Uber l doc wagdy
+7/29/2026,9:27,expense,48,,,Pocket,,Transport,To work,To work
+7/29/2026,16:22,expense,16.5,,,Visa,,Other,Unknown money,
+7/29/2026,16:22,transfer,200,,5,Visa,Pocket,Transfer,Visa to Pocket,
+7/29/2026,17:46,expense,38,,,Pocket,,Transport,To work,Home
+7/29/2026,19:58,expense,30,,,Pocket,,Other,Small stuff & tips,Wala3a
+7/29/2026,22:31,expense,235,,,Visa,,Food,Coffee & cafes,1980 sl
+7/29/2026,22:52,expense,28,,,Pocket,,Transport,Other rides,Way to galleria
+7/29/2026,22:52,expense,25,,,Pocket,,Transport,Other rides,Galleria home
+7/30/2026,10:34,expense,45,,,Pocket,,Transport,To work,Way to work
+7/30/2026,15:06,transfer,100,,5,Visa,Pocket,Transfer,Visa to Pocket,
+7/30/2026,15:29,expense,67,,,Visa,,Food,Groceries & snacks,Maya w leban w brownies
+7/30/2026,17:06,expense,40,,,Pocket,,Transport,To work,Home
+7/30/2026,23:12,expense,500,,,Visa,,Personal,Pharmacy & health,Session maa arwa
+7/30/2026,23:12,expense,106.91,,,Visa,,Transport,Other rides,Uber le arwa
+7/31/2026,13:08,expense,37,,,Pocket,,Other,Unknown money,errors
+7/31/2026,13:09,expense,84.94,,,Visa,,Transport,Other rides,Uber mn arwa
+7/31/2026,19:35,expense,9,,,Pocket,,Transport,Other rides,Home tony
+8/1/2026,0:24,transfer,50,,,Pocket,Visa,Transfer,Pocket to Visa,
+8/1/2026,0:25,income,,16500,,Visa,,Income,Salary,August salary
+8/1/2026,0:25,expense,80.5,,,Visa,,Personal,Toiletries,Sensodine
+8/1/2026,12:56,expense,30,,,Visa,,Food,Groceries & snacks,Water
+8/1/2026,19:19,expense,150,,,Visa,,Personal,Haircut & grooming,7ela2a
+8/1/2026,19:20,expense,750.9,,,Visa,,Personal,Haircut & grooming,Makana
+8/1/2026,20:30,expense,180.5,,,Visa,,Study & work,Printing & supplies,Taswir w souar
+8/2/2026,8:00,expense,845.5,,,Visa,,Bills,Mama mobile,
+8/2/2026,10:56,expense,106.8,,,Visa,,Giving & family,Home & parents,Ahwa le baba
+8/2/2026,10:57,transfer,500,,5,Visa,Pocket,Transfer,Visa to Pocket,
+8/2/2026,11:59,expense,200,,,Pocket,,Study & work,Official papers,Feish
+8/2/2026,13:54,expense,500,,,Visa,,Transport,Car & fuel,Banzen le baba
+8/2/2026,13:55,expense,60,,,Pocket,,Food,Groceries & snacks,Akl leya w le baba
+8/2/2026,17:42,expense,1500,,,Visa,,Study & work,Official papers,Graduation certficates
+8/3/2026,20:48,expense,690,,,Visa,,Food,Eating out,Shushi
+8/3/2026,22:28,expense,80,,,Visa,,Food,Groceries & snacks,Water breadfast
+8/3/2026,22:28,expense,25,,,Pocket,,Other,Small stuff & tips,Tips
+8/3/2026,22:28,transfer,25,,,Pocket,Visa,Transfer,Pocket to Visa,
+8/3/2026,22:29,expense,47,,,Pocket,,Transport,To work,Way home
+8/4/2026,9:26,expense,35,,,Pocket,,Transport,To work,To pola
+8/4/2026,16:58,expense,37.5,,,Visa,,Food,Groceries & snacks,Pepsi maya
+8/5/2026,7:57,transfer,200,,5,Visa,Pocket,Transfer,Visa to Pocket,
+8/5/2026,7:57,expense,42,,,Pocket,,Transport,To work,To home
+8/5/2026,10:13,expense,15,,,Pocket,,Food,Groceries & snacks,Mayya l pola
+8/5/2026,10:41,expense,65.5,,,Visa,,Food,Groceries & snacks,Fetar
+8/5/2026,19:47,expense,60,,,Pocket,,Transport,To work,
+8/5/2026,19:47,expense,1059.36,,,Visa,,Study & work,University,Masters admission
+8/6/2026,10:19,expense,42,,,Pocket,,Transport,To work,To pola arma
+8/7/2026,10:21,expense,10.5,,,Visa,,Fun,Games & PlayStation,7
+8/7/2026,11:30,expense,60,,,Pocket,,Transport,To work,To Home
+8/7/2026,11:31,expense,60.29,,,Visa,,Food,Groceries & snacks,Fetar wana rayeh ARMA
+8/7/2026,11:33,expense,138,,,Pocket,,Other,Unknown money,Dk ra7o feein
+8/8/2026,8:28,expense,25,,,Visa,,Food,Groceries & snacks,Fetar
+8/8/2026,8:29,transfer,200,,5,Visa,Pocket,Transfer,Visa to Pocket,
+8/9/2026,0:44,expense,20,,,Pocket,,Food,Groceries & snacks,Water
+8/9/2026,0:44,expense,90,,,Visa,,Food,Groceries & snacks,Mayya w akl
+8/9/2026,0:46,expense,15,,,Pocket,,Food,Groceries & snacks,Leban
+8/9/2026,8:27,expense,6,,,Pocket,,Food,Groceries & snacks,Water
+8/10/2026,12:35,expense,17,,,Pocket,,Transport,To work,To osama
+8/10/2026,12:36,expense,139.95,,,Visa,,Transport,Other rides,To baba uber
+8/10/2026,12:36,expense,34,,,Pocket,,Food,Eating out,Fetar
+8/10/2026,12:36,expense,40,,,Pocket,,Giving & family,Home & parents,Ahwa le baba
+8/10/2026,14:58,expense,4487,,,Visa,,Study & work,Official papers,Karneh el nekaba
+8/10/2026,14:58,expense,50,,,Pocket,,Giving & family,Home & parents,Moftah le baba
+8/10/2026,21:54,transfer,500,,5,Visa,Pocket,Transfer,Visa to Pocket,
+8/10/2026,21:55,expense,200,,,Pocket,,Study & work,Official papers,Estemara
+8/10/2026,21:55,expense,20,,,Pocket,,Food,Groceries & snacks,Water
+8/10/2026,21:55,expense,20,,,Pocket,,Study & work,Printing & supplies,Tasweir
+8/11/2026,8:58,expense,8,,,Pocket,,Transport,To work,To osama
+8/11/2026,18:39,expense,12,,,Pocket,,Transport,To work,Way to home
+8/12/2026,16:29,expense,200.5,,,Pocket,,Giving & family,Lent or paid for someone,Rick
+8/12/2026,16:30,expense,234.95,,,Visa,,Giving & family,Lent or paid for someone,rick
+8/12/2026,16:36,expense,133,,,Visa,,Other,Unknown money,Dk
+8/12/2026,16:36,income,,400,,Visa,,Income,Paid back to me,Ashan saraft 3ala rick
+8/12/2026,17:48,expense,10,,,Pocket,,Transport,Other rides,To ameer
+8/12/2026,19:54,expense,109.95,,,Visa,,Food,Eating out,Cake
+8/12/2026,20:19,expense,40.5,,,Visa,,Food,Coffee & cafes,Shai maa ameer
+8/13/2026,10:10,transfer,3000,,5,Visa,Pocket,Transfer,Visa to Pocket,
+8/13/2026,10:39,expense,2650,,,Pocket,,Study & work,Official papers,Passport
+8/13/2026,11:19,expense,90,,,Pocket,,Food,Eating out,Fetar
+8/13/2026,11:33,expense,7,,,Pocket,,Food,Groceries & snacks,Watee
+8/13/2026,18:48,expense,9,,,Pocket,,Transport,To work,Home
+8/14/2026,13:03,expense,45,,,Pocket,,Food,Groceries & snacks,Pepsi w leban
+8/14/2026,20:45,expense,10,,,Pocket,,Transport,Other rides,To ameer
+8/15/2026,2:39,expense,100,,,Pocket,,Food,Groceries & snacks,Hagat lzom el a3da
+8/15/2026,14:15,expense,16.69,,,Visa,,Bills,Internet & recharge,Sha7n el 012
+8/15/2026,16:22,expense,500.5,,,Visa,,Giving & family,Home & parents,Takief baba
+8/16/2026,9:59,expense,52,,,Pocket,,Transport,To work,To work
+8/16/2026,16:26,expense,50.5,,,Visa,,Food,Eating out,Fetar
+8/16/2026,18:00,expense,52,,,Pocket,,Transport,To work,From work to hospital
+8/16/2026,19:07,expense,20.62,,,Visa,,Personal,Pharmacy & health,Doctor 3ezam mama edetholy
+8/16/2026,20:55,expense,6,,,Visa,,Personal,Pharmacy & health,Adweya mama dafa3etha
+8/16/2026,22:06,transfer,60,,,Pocket,Visa,Transfer,Pocket to Visa,
+8/17/2026,8:22,transfer,200,,5.5,Visa,Pocket,Transfer,Visa to Pocket,
+8/18/2026,12:21,expense,10,,,Pocket,,Personal,Pharmacy & health,Eyas daght
+8/18/2026,12:21,expense,125.13,,,Visa,,Transport,Other rides,Uber le ameer
+8/19/2026,11:44,expense,1136,,,Visa,,Personal,Pharmacy & health,Ta7aleil
+8/19/2026,18:52,expense,20,,,Pocket,,Personal,Pharmacy & health,Est daght
+8/19/2026,18:53,expense,30,,,Pocket,,Transport,Car & fuel,Parking
+8/19/2026,18:53,expense,180,,,Visa,,Food,Groceries & snacks,Breadfast
+8/20/2026,18:48,expense,41.96,,,Visa,,Transport,Other rides,Uber to home
+8/20/2026,19:02,expense,69.95,,,Visa,,Transport,To work,Uber le palm
+8/20/2026,21:31,transfer,50,,,Visa,Pocket,Transfer,Visa to Pocket,
+8/22/2026,13:27,expense,2000,,,Visa,,Giving & family,3shour,
+8/22/2026,19:11,income,,1000,,Visa,,Income,From family,
+8/22/2026,20:22,expense,190,,,Visa,,Food,Coffee & cafes,Kk
+8/22/2026,20:27,transfer,200,,,Visa,Pocket,Transfer,Visa to Pocket,
+8/22/2026,23:11,expense,85,,,Pocket,,Food,Groceries & snacks,Hqgat leya ana w arwa
+8/23/2026,10:18,expense,18,,,Visa,,Transport,Other rides,Etkhasamo men Uber
+8/23/2026,10:19,expense,45,,,Pocket,,Transport,To work,To work
+8/23/2026,20:49,expense,70,,,Pocket,,Transport,To work,To home
+8/23/2026,20:50,expense,41.96,,,Visa,,Transport,Other rides,Uber
+8/24/2026,9:45,expense,79,,,Pocket,,Transport,To work,To work
+8/24/2026,9:46,income,,200,,Pocket,,Income,From family,
+8/25/2026,12:56,expense,30,,,Visa,,Food,Groceries & snacks,Water w akl
+8/25/2026,18:44,transfer,500,,5,,Pocket,Transfer,Visa to Pocket,
+8/25/2026,20:12,expense,38,,,Pocket,,Transport,To work,Back home
+8/25/2026,20:12,expense,30,,,Pocket,,Food,Groceries & snacks,
+8/26/2026,9:40,expense,41,,,Pocket,,Transport,To work,To work
+8/26/2026,19:42,expense,144.2,,,Visa,,Bills,Apps & subscriptions,Spotify
+8/26/2026,19:43,expense,39.95,,,Visa,,Transport,To work,To Work
+8/26/2026,19:44,expense,38,,,Pocket,,Transport,To work,To home
+8/29/2026,21:41,expense,150.5,,,Visa,,Personal,Haircut & grooming,7ela2a
+8/30/2026,13:49,expense,32,,,Pocket,,Transport,To work,To work
+8/30/2026,13:50,expense,10,,,Pocket,,Food,Groceries & snacks,Water
+8/30/2026,13:50,expense,10,,,Pocket,,Personal,Pharmacy & health,Est daght
+8/30/2026,13:50,expense,134.94,,,Visa,,Transport,To work,To work ubee
+8/31/2026,9:15,expense,250.5,,,Visa,,Fun,Games & PlayStation,Gta V
+8/31/2026,9:16,expense,48,,,Pocket,,Transport,To work,Back home
+8/31/2026,20:23,expense,40,,,Pocket,,Transport,To work,To work
+8/31/2026,20:24,expense,41.95,,,Visa,,Transport,To work,To work
+8/31/2026,20:25,expense,97,,,Visa,,Food,Eating out,Fetar
+8/31/2026,20:25,expense,312,,,Pocket,,Other,Unknown money,
+8/31/2026,20:25,expense,631.69,,,Visa,,Other,Unknown money,
+9/1/2026,0:24,income,,16500,,Visa,,Income,Salary,
+9/1/2026,0:24,expense,3503.5,,,Visa,,Giving & family,3shour,
+9/1/2026,0:25,expense,2849.9,,,Visa,,Bills,Internet & recharge,WIFI
+9/1/2026,21:21,expense,845.5,,,Visa,,Bills,Mama mobile,
+9/2/2026,9:39,expense,43,,,Pocket,,Transport,To work,To work
+9/3/2026,13:33,expense,85,,,Pocket,,Study & work,Office expenses,Laban ll offiice
+9/3/2026,13:34,expense,301.5,,,Visa,,Transport,To work,Uber
+9/3/2026,13:34,transfer,200,,,Visa,Pocket,Transfer,Visa to Pocket,
+9/3/2026,13:34,expense,100,,,Pocket,,Food,Eating out,shawerma
+9/3/2026,13:36,expense,34.97,,,Visa,,Transport,To work,Uber ll shoghl
+9/3/2026,13:37,expense,30,,,Pocket,,Food,Groceries & snacks,Water
+9/3/2026,20:41,expense,5,,,Pocket,,Transport,Other rides,To tony
+9/3/2026,20:41,expense,15,,,Pocket,,Food,Groceries & snacks,Water
+9/3/2026,23:41,expense,299,,,Visa,,Personal,Toiletries,Deodorant
+9/3/2026,23:42,transfer,100,,0.5,Visa,Pocket,Transfer,Visa to Pocket,
+9/3/2026,23:42,expense,20,,,Pocket,,Food,Groceries & snacks,Zabadoo
+9/4/2026,18:37,expense,34,,,Pocket,,Food,Groceries & snacks,Pepsi
+9/4/2026,18:37,expense,120,,,Visa,,Food,Eating out,Salama
+9/5/2026,3:10,expense,30,,,Visa,,Fun,Games & PlayStation,David
+9/6/2026,8:09,expense,85.73,,,Visa,,Transport,Other rides,
+9/6/2026,8:10,income,,100,,Pocket,,Income,From family,Mama
+9/6/2026,8:10,expense,50,,,Pocket,,Study & work,Official papers,Shehadet melad
+9/6/2026,8:49,transfer,100,,5,Visa,Pocket,Transfer,Visa to Pocket,
+9/6/2026,8:49,transfer,100,,,Visa,,Transfer,Visa to Pocket,"Left Visa, but the sheet only shows 100 arriving in Pocket"
+9/6/2026,8:50,expense,22,,,Pocket,,Food,Groceries & snacks,Water
+9/6/2026,8:50,expense,350,,,Visa,,Study & work,Official papers,Shehada
+9/6/2026,9:36,expense,46,,,Pocket,,Transport,To work,To work
+9/6/2026,21:16,expense,32,,,Pocket,,Transport,To work,Way back home
+9/7/2026,14:18,expense,30,,,Pocket,,Food,Groceries & snacks,
+9/7/2026,14:18,expense,40,,,Visa,,Food,Groceries & snacks,
+9/7/2026,14:19,transfer,500,,,Visa,Pocket,Transfer,Visa to Pocket,
+9/7/2026,14:19,expense,200,,,Pocket,,Study & work,Official papers,Targama
+9/7/2026,14:20,expense,944.35,,,Visa,,Study & work,Official papers,Taharokat
+9/7/2026,19:50,expense,380.5,,,Visa,,Food,Eating out,Matghout dagag
+9/8/2026,10:29,expense,40,,,Pocket,,Transport,To work,Way to work
+9/8/2026,10:30,expense,200,,,Visa,,Study & work,Official papers,Bank statement
+9/8/2026,11:30,expense,46.1,,,Visa,,Transport,To work,uber to work
+9/9/2026,8:21,expense,20,,,Pocket,,Transport,To work,Way back home
+9/14/2026,21:50,expense,90.5,,,Visa,,Food,Eating out,Akl fel maktab
+9/14/2026,21:51,expense,42,,,Pocket,,Transport,To work,Way to work
+9/14/2026,21:51,expense,24.98,,,Visa,,Transport,To work,Uber to work
+9/14/2026,21:52,expense,36.9,,,Visa,,Food,Groceries & snacks,Water
+9/14/2026,21:52,expense,185,,,Visa,,Other,Unknown money,Dk ana 3amal eih
+9/14/2026,21:53,transfer,1000,,5,Visa,Pocket,Transfer,Visa to Pocket,
+9/14/2026,21:53,expense,520,,,Pocket,,Big buys & goals,Travel,USD to egp
+9/14/2026,21:54,expense,70,,,Pocket,,Study & work,Official papers,Sorett Visa
+9/14/2026,21:55,expense,20,,,Visa,,Other,Bank fees,Ta7weil
+9/14/2026,21:55,expense,200,,,Visa,,Transport,Car & fuel,banzein
+9/14/2026,21:56,expense,231.79,,,Visa,,Study & work,University,gam3a
+9/14/2026,21:56,expense,44.95,,,Visa,,Transport,Other rides,uber to Pablo and 3abdo
+9/14/2026,21:57,expense,15,,,Visa,,Transport,To work,Way to work
+9/14/2026,21:57,expense,54,,,Pocket,,Transport,To work,Way to work
+9/14/2026,21:57,expense,47,,,Pocket,,Transport,To work,Way home
+9/14/2026,21:58,expense,30,,,Pocket,,Giving & family,Home & parents,Laban le mama
+9/14/2026,22:03,expense,200.5,,,Visa,,Giving & family,Lent or paid for someone,To jean
+9/14/2026,22:05,expense,152.93,,,Visa,,Other,Unknown money,
+9/14/2026,22:07,expense,474,,,Pocket,,Other,Unknown money,Dk lehad delwa2ty raho fein
+9/15/2026,10:44,expense,44,,,Pocket,,Transport,To work,To work
+9/15/2026,19:30,expense,10,,,Pocket,,Transport,To work,Way to home
+9/16/2026,13:50,expense,10,,,Pocket,,Food,Groceries & snacks,Water
+9/16/2026,13:51,expense,34,,,Pocket,,Transport,To work,Way to work
+9/16/2026,13:51,expense,30.35,,,Visa,,Transport,To work,Way to work
+9/16/2026,19:41,transfer,150,,5,Visa,Pocket,Transfer,Visa to Pocket,
+9/16/2026,19:41,expense,37,,,Pocket,,Transport,To work,Wayy home
+9/18/2026,10:04,expense,35,,,Pocket,,Transport,To work,Wayy to work
+9/18/2026,10:05,expense,34.96,,,Visa,,Transport,To work,Uber work
+9/18/2026,10:05,expense,60.5,,,Visa,,Food,Groceries & snacks,Korean noodles
+9/18/2026,10:06,expense,37,,,Pocket,,Transport,To work,Way home
+9/18/2026,10:06,expense,120.5,,,Visa,,Personal,Haircut & grooming,7ala2t
+9/18/2026,10:06,expense,20,,,Pocket,,Other,Small stuff & tips,Tips
+9/18/2026,10:07,expense,7,,,Pocket,,Food,Groceries & snacks,Water
+9/18/2026,10:07,expense,10,,,Pocket,,Food,Groceries & snacks,Assab
+9/18/2026,10:09,expense,-30.72,,,Visa,,Other,Unknown money,
+9/18/2026,18:47,expense,77.3,,,Visa,,Transport,Other rides,Uber keneisa
+9/18/2026,18:47,expense,30.5,,,Visa,,Fun,Games & PlayStation,David
+9/18/2026,18:48,expense,100,,,Visa,,Food,Drinks & bar,Beera
+9/18/2026,23:24,expense,180,,,Visa,,Personal,Toiletries,Floss
+9/19/2026,16:06,expense,76.96,,,Visa,,Transport,Other rides,Way to judy
+9/19/2026,18:53,expense,20,,,Visa,,Transport,Other rides,Wahat
+9/19/2026,22:51,expense,190,,,Visa,,Food,Drinks & bar,Drinks
+9/20/2026,17:40,expense,27,,,Pocket,,Transport,To work,Way to work
+9/20/2026,17:41,expense,37.06,,,Visa,,Transport,To work,Uber to work
+9/20/2026,19:48,expense,37,,,Pocket,,Transport,To work,Way home
+9/21/2026,7:48,expense,45,,,Pocket,,Giving & family,Home & parents,Di el mafroud others aw home exp
+9/21/2026,8:42,transfer,100,,3,Visa,Pocket,Transfer,Visa to Pocket,
+9/21/2026,8:43,expense,7,,,Visa,,Food,Groceries & snacks,Warer
+9/26/2026,14:52,income,,100,,Pocket,,Income,From family,
+9/26/2026,14:52,expense,75.4,,,Visa,,Transport,To work,Way home uber
+9/26/2026,14:53,expense,10,,,Pocket,,Study & work,Printing & supplies,Tasweer br protocol
+9/26/2026,14:53,expense,12,,,Pocket,,Transport,To work,Way to osama
+9/26/2026,14:53,expense,7,,,Pocket,,Transport,To work,Way from osama
+9/26/2026,14:53,income,,200,,Pocket,,Income,From family,From mama
+9/26/2026,14:54,expense,34,,,Pocket,,Transport,To work,Way to work
+9/26/2026,14:55,expense,196.31,,,Visa,,Study & work,Office expenses,Maktab Exp Laban lel maktab
+9/26/2026,14:55,expense,35,,,Pocket,,Transport,To work,Way Back home
+9/26/2026,14:56,expense,19,,,Pocket,,Transport,To work,Way to osama
+9/26/2026,14:56,expense,10,,,Pocket,,Food,Groceries & snacks,Water
+9/26/2026,14:57,expense,37,,,Pocket,,Transport,To work,Way Back Home
+9/26/2026,14:57,income,,281.5,,Visa,,Income,Paid back to me,Makan el laban ele gebto lel maktab
+9/26/2026,14:58,expense,144.2,,,Visa,,Bills,Apps & subscriptions,Spot
+9/26/2026,14:59,expense,60.5,,,Visa,,Food,Groceries & snacks,SuperMarket
+9/26/2026,15:00,expense,32.94,,,Visa,,Transport,To work,Uber Work
+9/26/2026,15:01,expense,36.44,,,Visa,,Other,Unknown money,Msh 3aref eh el flos di
+9/26/2026,15:02,expense,158.5,,,Pocket,,Other,Unknown money,msh faker gebt eh
+9/27/2026,9:12,transfer,207,,5,Visa,Pocket,Transfer,Visa to Pocket,
+9/27/2026,9:13,expense,7,,,Pocket,,Food,Groceries & snacks,
+9/27/2026,16:00,expense,200,,,Visa,,Other,Bank fees,Cridet card subscription
+9/27/2026,18:39,expense,340.5,,,Visa,,Transport,To work,Way to home
+9/28/2026,18:45,expense,34,,,Pocket,,Transport,To work,Way to work
+9/28/2026,18:46,expense,34.84,,,Visa,,Transport,To work,Uber to work
+9/28/2026,18:47,expense,150.5,,,Visa,,Bills,Internet & recharge,20 GBS
+9/28/2026,18:47,expense,7,,,Pocket,,Food,Groceries & snacks,Water
+9/28/2026,18:47,expense,37,,,Pocket,,Transport,To work,Way back home
+9/28/2026,18:50,expense,10,,,Pocket,,Transport,Car & fuel,Karta
+9/29/2026,18:50,expense,35,,,Pocket,,Transport,To work,Way to work
+9/29/2026,18:51,expense,37.2,,,Visa,,Transport,To work,Wat to work uber
+9/29/2026,18:51,expense,32,,,Pocket,,Transport,To work,Way home
+9/30/2026,13:51,expense,7,,,Pocket,,Transport,To work,Way to osama
+9/30/2026,13:51,expense,47.21,,,Visa,,Transport,To work,way back home uber
+9/30/2026,13:51,expense,269.15,,,Visa,,Personal,Toiletries,shampoo
+9/30/2026,13:51,income,,159,,Pocket,,Income,From family,mama
+10/1/2026,1:34,income,,16500,,Visa,,Income,Salary,
+10/1/2026,12:05,expense,845.5,,,Visa,,Bills,Mama mobile,
+10/1/2026,22:41,expense,65,,,Visa,,Study & work,Printing & supplies,Tasweer wara2
+10/2/2026,11:54,expense,85,,,Pocket,,Fun,Games & PlayStation,Ps david
+10/2/2026,15:39,expense,84.62,,,Visa,,Transport,Other rides,Way to church
+10/2/2026,15:39,expense,76.96,,,Visa,,Transport,Other rides,Way home
+10/2/2026,15:40,expense,25,,,Pocket,,Food,Groceries & snacks,Mayya w 3aseir
+10/2/2026,21:23,expense,845.5,,,Visa,,Bills,Mama mobile,
+10/2/2026,23:42,expense,45,,,Pocket,,Food,Coffee & cafes,Ahwa
+10/4/2026,8:38,expense,44,,,Pocket,,Transport,To work,Way to work
+10/4/2026,10:14,expense,34.67,,,Visa,,Transport,To work,Uber
+10/4/2026,11:05,expense,1021.02,,,Visa,,Personal,Clothes & accessories,Ma7faza
+10/5/2026,8:52,expense,166.86,,,Visa,,Transport,To work,Uber home
+10/5/2026,9:03,expense,41.97,,,Visa,,Transport,To work,Uber to work
+10/7/2026,12:17,expense,50,,,Pocket,,Other,Small stuff & tips,Cord
+10/7/2026,12:18,expense,41.97,,,Visa,,Transport,To work,Way to Osama
+10/7/2026,12:18,expense,50.37,,,Visa,,Transport,To work,Way home
+10/7/2026,12:19,expense,12,,,Pocket,,Transport,To work,Way to Osama
+10/7/2026,12:19,expense,10,,,Pocket,,Food,Groceries & snacks,Water
+10/7/2026,12:20,expense,52,,,Pocket,,Transport,To work,Way to work
+10/7/2026,12:23,income,,240,,Pocket,,Income,From family,
+10/7/2026,13:15,expense,3503.5,,,Visa,,Giving & family,3shour,
+10/7/2026,18:16,expense,34.5,,,Visa,,Transport,To work,Way to gas
+10/7/2026,18:17,expense,38,,,Pocket,,Transport,To work,Way to home
+10/7/2026,18:17,expense,7,,,Pocket,,Food,Groceries & snacks,Water
+10/7/2026,20:34,expense,55.5,,,Visa,,Food,Eating out,Fetar Maktab
+10/8/2026,11:45,expense,150.5,,,,,Personal,Haircut & grooming,Hela2a
+10/8/2026,11:46,expense,-3.3,,,Visa,,Other,Unknown money,
+10/11/2026,0:00,expense,0,,,Visa,,Transport,Other rides,Uber kenesa
+10/11/2026,8:32,expense,89.95,,,Visa,,Transport,Other rides,Uber
+10/11/2026,8:33,expense,375,,,Visa,,Food,Coffee & cafes,
+10/11/2026,8:34,expense,780.78,,,Visa,,Food,Eating out,Don
+10/11/2026,8:35,expense,559.5,,,Visa,,Giving & family,Lent or paid for someone,Mobile jean
+10/11/2026,8:36,expense,1701.7,,,Visa,,Giving & family,Home & parents,Battery baba
+10/11/2026,8:36,expense,65.5,,,Visa,,Fun,Games & PlayStation,Ps
+10/11/2026,8:36,transfer,200,,5.5,Visa,Pocket,Transfer,Visa to Pocket,
+10/11/2026,8:37,expense,10,,,Pocket,,Transport,Car & fuel,Sayes
+10/11/2026,8:37,expense,45.5,,,Visa,,Study & work,Printing & supplies,Tasweir
+10/11/2026,8:38,expense,20,,,Pocket,,Transport,Other rides,Mwaslat kneesa
+10/11/2026,8:39,expense,40,,,Pocket,,Fun,Games & PlayStation,David
+10/12/2026,7:50,expense,42,,,Pocket,,Transport,To work,
+10/12/2026,7:51,expense,34.97,,,Visa,,Transport,To work,Uber
+10/12/2026,7:51,expense,52,,,Pocket,,Transport,To work,Way back home
+10/13/2026,9:53,expense,54,,,Pocket,,Transport,To work,Way to work
+10/13/2026,9:54,transfer,1900,,1.9,Visa,Pocket,Transfer,Visa to Pocket,
+10/13/2026,9:54,expense,10,,,Pocket,,Giving & family,Church & charity,Kiensa
+10/13/2026,9:55,expense,42,,,Pocket,,Transport,To work,Back home
+10/15/2026,10:01,expense,37,,,Pocket,,Transport,To work,Way to work
+10/15/2026,10:01,expense,48.57,,,Visa,,Transport,To work,Uber
+10/15/2026,10:02,expense,207.55,,,Visa,,Study & work,Official papers,تصريح سفر
+10/15/2026,10:03,expense,200,,,Pocket,,Fun,Outings & events,Padel
+10/15/2026,10:03,transfer,600,,,Pocket,Visa,Transfer,Pocket to Visa,
+10/15/2026,10:04,expense,30,,,Pocket,,Transport,To work,Back home
+10/15/2026,10:05,expense,7,,,Pocket,,Transport,To work,To osama
+10/15/2026,10:05,expense,55.65,,,Visa,,Transport,To work,Uber back work
+10/15/2026,10:07,expense,14,,,Pocket,,Food,Groceries & snacks,Water
+10/15/2026,10:19,expense,36.04,,,Visa,,Bills,Apps & subscriptions,Getcontact
+10/16/2026,2:19,expense,34,,,Pocket,,Transport,To work,To work
+10/16/2026,2:20,expense,57.93,,,Visa,,Transport,To work,Uber to work
+10/16/2026,2:20,expense,32,,,Pocket,,Transport,To work,Way back home
+10/16/2026,2:20,expense,40,,,Pocket,,Food,Groceries & snacks,rayeb
+10/16/2026,2:20,expense,35,,,Pocket,,Study & work,Printing & supplies,file w hegara
+10/16/2026,2:21,transfer,700,,,Pocket,Visa,Transfer,Pocket to Visa,
+10/16/2026,2:21,income,,2000,,Visa,,Income,Other,dodo edany 2k
+10/16/2026,2:22,expense,162.82,,,Visa,,Other,Unknown money,
+10/16/2026,2:23,expense,34,,,Pocket,,Other,Unknown money,
+10/17/2026,10:57,expense,81.6,,,Visa,,Transport,Other rides,Uber to kenesa
+10/17/2026,10:57,expense,89.95,,,Visa,,Transport,Other rides,Uber To Skaria
+10/17/2026,10:57,expense,380.8,,,Visa,,Food,Eating out,Honey Mustard
+10/17/2026,10:58,expense,36.8,,,Visa,,Transport,Other rides,Uber To Mallofegy
+10/17/2026,10:58,expense,2200,,,Visa,,Personal,Clothes & accessories,Gazma
+10/17/2026,10:59,expense,150,,,Visa,,Personal,Haircut & grooming,7ela2a
+10/17/2026,11:05,expense,50,,,Pocket,,Fun,Games & PlayStation,David PS
+10/17/2026,16:02,expense,82,,,Visa,,Study & work,University,Mozakra
+10/20/2026,17:29,expense,1132.98,,,Visa,,Giving & family,Lent or paid for someone,Claude le ojo
+10/26/2026,9:41,expense,37,,,Pocket,,Transport,To work,
+10/26/2026,9:41,expense,17,,,Pocket,,Food,Groceries & snacks,
+10/27/2026,14:13,expense,35.13,,,Visa,,Transport,To work,To work uber
+10/27/2026,14:14,expense,42,,,Pocket,,Transport,To work,Back home
+10/27/2026,14:14,expense,12,,,Pocket,,Transport,To work,Way to ossama
+10/28/2026,9:39,expense,55.96,,,Visa,,Transport,To work,Uber back home
+10/31/2026,22:57,transfer,300,,5,Visa,Pocket,Transfer,Visa to Pocket,
+10/31/2026,23:00,expense,160.22,,,Visa,,Other,Unknown money,
+11/1/2026,0:00,income,,16500,,Visa,,Income,Salary,Salary October
+11/1/2026,0:00,expense,500,,,Visa,,Bills,Phone installment,Loan Mobile
+11/1/2026,0:00,expense,4138.56,,,Visa,,Big buys & goals,Travel,Credit netherlands
+11/1/2026,0:00,expense,1100,,,Visa,,Giving & family,Lent or paid for someone,Claude Ojo
+11/1/2026,0:00,expense,1601.6,,,Visa,,Giving & family,3shour,3shour
+11/1/2026,0:00,expense,845.5,,,Visa,,Bills,Mama mobile,Mobile Mama
+11/1/2026,8:36,expense,44.91,,,Visa,,Transport,To work,Way to ossama
+11/1/2026,18:47,expense,7,,,Pocket,,Transport,To work,Way back home
+11/2/2026,8:16,expense,69.9,,,Visa,,Transport,Other rides,Way to starbucks
+11/2/2026,8:16,expense,395,,,Visa,,Food,Coffee & cafes,Me and mero
+11/2/2026,8:17,expense,17.3,,,Visa,,Study & work,Printing & supplies,Taswwer wara2
+11/2/2026,8:17,expense,10,,,Pocket,,Food,Groceries & snacks,Halls
+11/2/2026,8:18,expense,10,,,Pocket,,Transport,To work,Way to ossama
+11/3/2026,19:05,expense,10,,,Pocket,,Transport,To work,Way to work
+11/3/2026,19:05,expense,10,,,Pocket,,Transport,To work,Way from work
+11/3/2026,19:06,expense,129.95,,,Visa,,Transport,To work,Way to work uber
+11/4/2026,18:59,expense,9,,,Pocket,,Transport,To work,Way back home
+11/5/2026,18:04,expense,1905.9,,,Visa,,Fun,Games & PlayStation,GTA-VI
+11/5/2026,18:04,expense,197.91,,,Visa,,Transport,To work,Uber work
+11/5/2026,18:04,expense,42.13,,,Visa,,Transport,Other rides,Tawseil balaty le tony
+11/5/2026,18:05,expense,10,,,Pocket,,Transport,To work,Way home
+11/6/2026,14:19,expense,10,,,Pocket,,Food,Groceries & snacks,Yansoun
+11/6/2026,14:20,expense,98.95,,,Visa,,Transport,Other rides,Church
+11/7/2026,10:58,expense,216.28,,,Visa,,Bills,Apps & subscriptions,
+11/8/2026,8:10,expense,9,,,Pocket,,Transport,To work,Back home
+11/9/2026,20:40,expense,12,,,Pocket,,Transport,To work,Way back home
+11/9/2026,20:40,expense,45,,,Pocket,,Food,Groceries & snacks,Pepsi
+11/11/2026,8:18,expense,32,,,Pocket,,Transport,To work,Fein 10 nov to work till 11 nov to work
+11/12/2026,8:20,expense,10,,,Pocket,,Transport,To work,Back from work
+11/12/2026,8:21,expense,5,,,,,Transport,To work,Way to work
+11/16/2026,20:56,expense,69.96,,,Visa,,Transport,Other rides,to chorale
+11/16/2026,20:57,expense,330,,,Visa,,Food,Coffee & cafes,Me and tony
+11/16/2026,20:57,expense,55.5,,,Visa,,Fun,Games & PlayStation,ps
+11/16/2026,20:58,expense,700,,,Visa,,Personal,Clothes & accessories,thermal
+11/16/2026,20:58,expense,630,,,Visa,,Personal,Toiletries,Perfume
+11/16/2026,20:59,expense,183.76,,,Visa,,Food,Eating out,Icecream aana w arwa
+11/16/2026,20:59,expense,139,,,Visa,,Transport,To work,way to work
+11/16/2026,21:00,expense,375.5,,,Visa,,Personal,Pharmacy & health,Doc wagdy
+11/16/2026,21:00,income,,300,,Pocket,,Income,From family,Ashan Uber
+11/16/2026,21:01,expense,10,,,Pocket,,Transport,To work,Way Back HOme
+11/16/2026,21:05,expense,517.54,,,Visa,,Other,Unknown money,
+11/17/2026,19:25,expense,10,,,Pocket,,Transport,To work,To movempick
+11/17/2026,19:26,expense,75,,,Pocket,,Food,Eating out,Dora
+11/18/2026,20:00,expense,260.5,,,Visa,,Food,Groceries & snacks,Leban
+11/18/2026,20:00,expense,9,,,Pocket,,Transport,To work,Back home
+11/25/2026,7:31,expense,40,,,Pocket,,Transport,To work,Way to work
+11/25/2026,7:32,expense,321,,,Visa,,Fun,Outings & events,Hafla
+11/25/2026,7:33,expense,40.5,,,Visa,,Food,Groceries & snacks,Shai w maya
+11/28/2026,10:15,expense,300.5,,,Visa,,Food,Eating out,Akl youm GTA
+11/28/2026,10:16,expense,62.5,,,Visa,,Transport,Other rides,Uber lel chorale
+11/28/2026,10:16,expense,144.9,,,Visa,,Transport,To work,Uber lel masna3
+11/28/2026,10:16,expense,133.2,,,Visa,,Transport,Other rides,Uber Back men el hafla
+11/28/2026,10:17,income,,8500,,Visa,,Income,Side work & bonus,Kuwait
+11/28/2026,10:18,expense,32.48,,,Visa,,Other,Unknown money,msh faker da kan eih
+11/28/2026,10:18,expense,1002,,,Visa,,Giving & family,Lent or paid for someone,Jean Khad mene flos
+11/28/2026,10:19,expense,9,,,Pocket,,Transport,Other rides,Way to halla2
+11/28/2026,10:19,expense,150.5,,,Visa,,Personal,Haircut & grooming,7ela2a
+11/28/2026,10:19,expense,27.96,,,Visa,,Transport,Other rides,Way home
+11/28/2026,10:20,expense,199,,,Visa,,Food,Eating out,MAC
+11/28/2026,10:20,expense,77.9,,,Visa,,Transport,Other rides,Uber kenesa
+11/28/2026,10:20,expense,111.1,,,Visa,,Transport,Other rides,Uber Kenesa
+11/28/2026,10:21,expense,76.96,,,Visa,,Transport,Other rides,Uber Kneesa
+11/28/2026,10:21,expense,69.97,,,Visa,,Transport,Other rides,Ubere kenesa
+11/28/2026,10:27,expense,50,,,Pocket,,Food,Eating out,Dorra
+11/28/2026,10:28,expense,50,,,Pocket,,Transport,To work,Mwaslat lel shoghgl total
+11/28/2026,10:28,expense,46,,,Pocket,,Other,Unknown money,
+11/30/2026,10:04,expense,43,,,Pocket,,Transport,To work,Way to work
+11/30/2026,10:05,expense,43.95,,,Visa,,Transport,To work,Uber
+11/30/2026,10:05,expense,325,,,Visa,,Food,Coffee & cafes,Breadfast
+11/30/2026,10:05,expense,20,,,Pocket,,Food,Groceries & snacks,Molto
+11/30/2026,10:06,expense,9809.8,,,Visa,,Big buys & goals,Tech & room,Goals : monitor
+11/30/2026,10:07,expense,100.5,,,Visa,,Giving & family,Lent or paid for someone,Jean
+11/30/2026,10:07,income,,3360,,Visa,,Income,Paid back to me,Ba2y flos netherlands
+11/30/2026,10:08,expense,43,,,Pocket,,Transport,To work,Wat to work
+11/30/2026,10:08,expense,45,,,Visa,,Transport,To work,Uber
+11/30/2026,10:09,expense,200,,,Visa,,Food,Eating out,Koshary
+11/30/2026,10:09,expense,625,,,Visa,,Big buys & goals,Tech & room,Goals speaker w stand
+11/30/2026,10:09,income,,200,,Pocket,,Income,From family,200 men mama
+11/30/2026,10:09,expense,49,,,Pocket,,Transport,To work,Way to work
+11/30/2026,10:09,expense,45,,,Visa,,Transport,To work,Uber to work
+11/30/2026,10:09,expense,247,,,Visa,,Transport,To work,Uber From Work
+11/30/2026,10:09,income,,640.5,,Visa,,Income,Side work & bonus,PTS
+12/1/2026,20:49,income,,16500,,Visa,,Income,Salary,
+12/1/2026,20:49,expense,500.5,,,Visa,,Bills,Phone installment,
+12/1/2026,20:53,expense,1100,,,Visa,,Bills,Apps & subscriptions,
+12/1/2026,20:53,expense,144,,,Visa,,Bills,Apps & subscriptions,
+12/1/2026,20:54,expense,35,,,Visa,,Bills,Apps & subscriptions,
+12/1/2026,20:55,expense,241.58,,,Visa,,Giving & family,Home & parents,Chatgpt le mama
+12/1/2026,20:56,expense,2402.4,,,Visa,,Giving & family,3shour,
+12/2/2026,8:31,expense,5,,,Pocket,,Transport,To work,Way to work
+12/24/2026,23:55,expense,70.29,,,Visa,,Transport,Other rides,Uber
+12/24/2026,23:56,expense,98.5,,,Visa,,Transport,Other rides,Uber
+12/24/2026,23:56,expense,50.4,,,Visa,,Transport,To work,Uber
+12/24/2026,23:57,expense,330.5,,,Visa,,Giving & family,Lent or paid for someone,Unknoowen L joudy
+12/24/2026,23:57,expense,79.97,,,Visa,,Transport,Other rides,Uber
+12/24/2026,23:58,expense,160,,,Visa,,Fun,Outings & events,Opera
+12/24/2026,23:58,expense,150.5,,,Visa,,Fun,Games & PlayStation,PS
+12/25/2026,0:03,expense,53.98,,,Visa,,Transport,Other rides,Uber
+12/25/2026,0:03,expense,88.6,,,Visa,,Transport,Other rides,Uber
+12/25/2026,0:03,expense,59.94,,,Visa,,Transport,To work,uber
+12/25/2026,0:07,expense,79.95,,,Visa,,Transport,Other rides,Uber
+12/25/2026,0:08,expense,124.37,,,Visa,,Transport,Other rides,Uber
+12/25/2026,0:08,expense,47,,,Visa,,Transport,Other rides,uber
+12/25/2026,0:09,expense,70.94,,,Visa,,Transport,Other rides,Uber
+12/25/2026,0:09,expense,9181.55,,,Visa,,Study & work,University,gam3a
+12/25/2026,0:10,expense,355.3,,,Visa,,Transport,To work,
+12/25/2026,0:10,expense,76.45,,,Visa,,Transport,To work,
+12/25/2026,0:10,expense,150.5,,,Visa,,Transport,To work,back From ma3rad
+12/25/2026,0:11,expense,94.5,,,Visa,,Food,Eating out,Kneisa
+12/25/2026,0:11,expense,-30,,,Visa,,Food,Eating out,Msh faker
+12/25/2026,0:12,expense,75.5,,,Visa,,Food,Eating out,sandwiches
+12/25/2026,0:12,expense,22,,,Visa,,Giving & family,Lent or paid for someone,Fawry le jean
+12/25/2026,0:12,expense,150.5,,,Visa,,Fun,Games & PlayStation,
+12/25/2026,0:14,expense,50.5,,,Visa,,Study & work,Office expenses,feisha lel maktab
+12/25/2026,0:16,expense,240.78,,,Visa,,Other,Unknown money,Dk
+12/25/2026,0:16,expense,385.5,,,Visa,,Big buys & goals,Tech & room,Raspbery pi cover
+12/25/2026,0:17,expense,205,,,Visa,,Other,Unknown money,Dk
+12/25/2026,0:17,expense,301,,,Visa,,Other,Unknown money,Dk
+12/25/2026,0:18,expense,60,,,Visa,,Food,Groceries & snacks,
+12/25/2026,0:18,expense,40.5,,,Visa,,Transport,Other rides,To arwa
+12/25/2026,0:19,expense,550,,,Visa,,Fun,Outings & events,Playground
+12/25/2026,0:19,expense,165,,,Visa,,Food,Eating out,Breadfast Tuna sand
+12/25/2026,0:20,expense,40,,,Visa,,Food,Groceries & snacks,Water
+12/25/2026,0:21,expense,211.5,,,Visa,,Other,Unknown money,Dk
+12/25/2026,0:22,expense,190.5,,,Visa,,Food,Drinks & bar,Drinks
+12/25/2026,0:23,expense,900.9,,,Visa,,Food,Drinks & bar,BAR
+12/25/2026,0:23,expense,160.5,,,Visa,,Transport,Other rides,Uber Back Home
+12/25/2026,0:23,expense,33.5,,,Visa,,Transport,To work,Uber Lel shoghl
+12/25/2026,0:24,expense,74.89,,,Visa,,Food,Eating out,
+12/25/2026,0:24,expense,30.5,,,Visa,,Food,Groceries & snacks,Indomie
+12/25/2026,0:24,income,,31000,,Visa,,Income,Side work & bonus,Sadiem
+12/25/2026,0:25,expense,1701.7,,,Visa,,Big buys & goals,Tech & room,Screen Lights
