@@ -94,11 +94,17 @@ textarea{resize:vertical;min-height:76px}
 table{font-size:14px}th,td{padding-left:4px}.sb{grid-template-columns:minmax(0,1fr) auto 3em;gap:2px 10px;padding-block:8px}.sb u{grid-column:1/-1;grid-row:2;height:10px}.sb span:nth-child(3){grid-column:2;grid-row:1}.sb small{grid-row:1;grid-column:3}
 .bar h2{flex-basis:100%}.bar select{flex:1}
 dialog{margin:auto 0 0;width:100%;border-radius:20px 20px 0 0}form{padding:16px 16px 22px}}
-.off .now,.off #viewD,.off #viewT,.off nav,.off #add,.off #fix{display:none!important}
+.off .now,.off #viewD,.off #viewT,.off #viewC,.off nav,.off #add,.off #fix{display:none!important}
 #setup{max-width:560px;margin:9vh auto 0;padding:28px}#setup h2{font-size:26px}#setup p{margin:8px 0 18px}#setup form{padding:0}#setup form p{margin:0}#setup .hint a{color:inherit;font-weight:700}#setup .hint{margin:14px 0 0}#setup #setErr{margin:16px 0 0}
 #foot{margin-top:28px;color:var(--mute);font-size:14px;overflow-wrap:anywhere}#change{border:0;background:none;text-decoration:underline;font-weight:700;min-height:44px;padding-inline:8px}
+.vs{margin-top:12px}.vs .hd{margin-bottom:8px}#vsS{font-weight:700}.vr{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:14px;align-items:center;min-height:38px}.vr u{height:18px;text-decoration:none}.vr i{display:block;height:100%;border-radius:0 4px 4px 0}.vr b{font-size:20px;font-weight:800;min-width:5.6em;text-align:right}
+#catGrid{columns:3 300px;column-gap:14px}.cc{break-inside:avoid;margin-bottom:14px;padding:18px}.ch{display:flex;align-items:center;gap:12px;margin-bottom:8px}.ch h3{margin:0;font-size:19px;font-weight:800;flex:1;overflow-wrap:anywhere}.ic b{color:var(--c);font-size:19px;font-weight:800}
+.cs{display:flex;align-items:center;gap:12px;width:100%;min-height:46px;margin:0;padding:6px 4px;border:0;border-top:1px solid var(--line);background:none;text-align:left}button.cs:hover{background:var(--field)}.cs span{flex:1;font-weight:500;overflow-wrap:anywhere}.cs small{font-size:14px;color:var(--mute)}.cs em{font-style:normal;font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:3px}.as{width:100%;margin-top:8px}
+#cDel{color:var(--bad)}
+@media(max-width:560px){nav a{flex:1 1 auto!important;font-size:15px;padding-inline:4px!important}.vr{grid-template-columns:1fr auto;gap:2px 10px;padding-block:6px}.vr u{grid-column:1/-1;grid-row:2;height:12px}.vr b{font-size:18px}}
+@media(max-width:350px){nav a{font-size:14px}.card{padding-inline:12px}table{font-size:12px;letter-spacing:-.02em}th{font-size:12px}th,td{padding-left:3px}}
 </style></head><body class="off">
-<header><div class="wrap"><h1>Daily cash flow</h1><nav aria-label="Sections"><a href="#dashboard" id="tabD">Dashboard</a><a href="#transactions" id="tabT">Transactions</a></nav></div></header>
+<header><div class="wrap"><h1>Daily cash flow</h1><nav aria-label="Sections"><a href="#dashboard" id="tabD">Dashboard</a><a href="#transactions" id="tabT">Transactions</a><a href="#categories" id="tabC">Categories</a></nav></div></header>
 <main class="wrap">
 <section id="setup" class="card" hidden>
 <div id="setLocal"><h2>Open your transactions</h2><p>Choose transactions.csv. Everything you add or edit is saved straight into that file.</p><div class="acts"><button class="btn solid" id="reopen" hidden>Open</button><button class="btn solid" id="pick">Choose transactions.csv</button></div><p class="hint">If the browser asks, choose Allow or Save changes.</p></div>
@@ -109,6 +115,7 @@ dialog{margin:auto 0 0;width:100%;border-radius:20px 20px 0 0}form{padding:16px 
 <div class="note" id="status" role="status" hidden><p id="statusT"></p></div>
 <div class="note" id="fix" hidden><p id="fixT"></p><button class="btn" id="fixB">Fix them</button></div>
 <section id="viewD">
+<div class="card vs"><div class="hd"><h2 id="vsT">Income vs. spent</h2><p id="vsS"></p></div><div class="vr"><span>Total income</span><u><i id="vsIb" style="background:var(--in)"></i></u><b id="vsI"></b></div><div class="vr"><span>Total spent</span><u><i id="vsOb" style="background:var(--out)"></i></u><b id="vsO"></b></div></div>
 <div class="bar"><h2 id="perT">2026</h2><select id="year" aria-label="Year"></select><select id="month" aria-label="Month"></select></div>
 <div class="grid">
 <div class="card w7"><div class="hd"><h2>Income vs. expenses</h2><p class="key"><span><i class="k" style="background:var(--in)"></i>Income</span><span><i class="k" style="background:var(--out)"></i>Expenses</span></p></div><div class="chart"><div id="gl"></div><div class="bars" id="bars"></div></div></div>
@@ -123,6 +130,7 @@ dialog{margin:auto 0 0;width:100%;border-radius:20px 20px 0 0}form{padding:16px 
 <div class="tot"><span id="tots"></span><button class="btn" id="clear" hidden>Clear filters</button></div>
 <div id="list"></div><button class="btn" id="more" hidden>Show more</button>
 </section>
+<section id="viewC" hidden><div class="bar"><h2>Categories</h2><button class="btn solid" id="addCat">Add category</button></div><div id="catGrid"></div></section>
 <p id="foot" hidden><span id="where"></span> <button id="change">Change</button></p></main>
 <button id="add" aria-label="Add transaction" title="Add transaction"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></button>
 <dialog id="dlg" aria-labelledby="dlgT"><form id="form" novalidate>
@@ -137,6 +145,7 @@ dialog{margin:auto 0 0;width:100%;border-radius:20px 20px 0 0}form{padding:16px 
 <p class="hint" id="hint" hidden></p><p class="err" id="err" role="alert" hidden></p>
 <div class="acts"><button class="btn solid" id="save">Save</button><button type="button" class="btn" id="again">Save and add another</button><button type="button" class="btn" id="del" hidden>Delete</button></div>
 </form></dialog>
+<dialog id="cdlg" aria-labelledby="cT"><form id="cform" novalidate><div class="fh"><h2 id="cT"></h2><button type="button" class="x" id="cClose" aria-label="Close">×</button></div><label class="f" id="cNameF">Category name<input id="cName" autocomplete="off" dir="auto"></label><label class="f" id="sNameF"><span id="sNameL">Subcategory name</span><input id="sName" autocomplete="off" dir="auto"></label><label class="f" id="inF">In category<select id="inC"></select></label><label class="f" id="toF"><span id="toL"></span><select id="toC"></select></label><p class="hint" id="cHint" hidden></p><p class="err" id="cErr" role="alert" hidden></p><div class="acts"><button class="btn solid" id="cSave">Save</button><button type="button" class="btn" id="cDel">Remove</button></div></form></dialog>
 <div id="toast" role="status" hidden><span id="toastT"></span><button id="undo" hidden>Undo</button></div>
 <script>/*!
  * GSAP 3.13.0
@@ -151,7 +160,7 @@ dialog{margin:auto 0 0;width:100%;border-radius:20px 20px 0 0}form{padding:16px 
 
 </script>
 <script>{
-const CATS={Food:['Eating out','Coffee & cafes','Groceries & snacks','Drinks & bar'],Transport:['To work','Other rides','Car & fuel'],Bills:['Mama mobile','Phone installment','Internet & recharge','Apps & subscriptions'],Personal:['Haircut & grooming','Pharmacy & health','Toiletries','Clothes & accessories'],Fun:['Games & PlayStation','Outings & events','Hobbies & music'],'Giving & family':['3shour','Church & charity','Home & parents','Gifts','Lent or paid for someone'],'Study & work':['University','Official papers','Printing & supplies','Office expenses'],'Big buys & goals':['Tech & room','Travel','Savings & investment'],Other:['Small stuff & tips','Unknown money','Bank fees'],Income:['Salary','Side work & bonus','From family','Paid back to me','Other'],Transfer:['Visa to Pocket','Pocket to Visa'],Start:['Opening balance']};
+let CATS={Food:['Eating out','Coffee & cafes','Groceries & snacks','Drinks & bar'],Transport:['To work','Other rides','Car & fuel'],Bills:['Mama mobile','Phone installment','Internet & recharge','Apps & subscriptions'],Personal:['Haircut & grooming','Pharmacy & health','Toiletries','Clothes & accessories'],Fun:['Games & PlayStation','Outings & events','Hobbies & music'],'Giving & family':['3shour','Church & charity','Home & parents','Gifts','Lent or paid for someone'],'Study & work':['University','Official papers','Printing & supplies','Office expenses'],'Big buys & goals':['Tech & room','Travel','Savings & investment'],Other:['Small stuff & tips','Unknown money','Bank fees'],Income:['Salary','Side work & bonus','From family','Paid back to me','Other'],Transfer:['Visa to Pocket','Pocket to Visa'],Start:['Opening balance']};
 const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],LONG=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const p2=n=>String(n).padStart(2,'0'),ymd=d=>d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate()),hms=d=>p2(d.getHours())+':'+p2(d.getMinutes())+':'+p2(d.getSeconds());
@@ -164,6 +173,9 @@ let stamp=null;
 
 /* data: transactions.csv is the only store. Every change rewrites that file. */
 const COLS=['Date','Time','Type','Expense','Income','Fee','Account','To account','Category','Subcategory','Description'];
+const LIST='Category list',DEF=CATS;
+function normal(C){const o=Object.create(null);for(const c in C)if(!['Other','Income','Transfer','Start'].includes(c)&&C[c].length)o[c]=[...C[c]];
+ o.Other=[...new Set([...(C.Other||[]),'Bank fees'])];o.Income=C.Income?.length?[...C.Income]:['Other'];for(const c of['Transfer','Start'])o[c]=[...new Set([...DEF[c],...(C[c]||[])])];return o}
 let extra=[],tag=null,queue=Promise.resolve(),busyAt=0,gen=0,tried={};
 const oops=say=>Object.assign(new Error(say),{say}),clash=()=>Object.assign(new Error('changed'),{clash:true});
 function cells(s){const head=s.split(/\r?\n/,1)[0],sep=head.includes(',')?',':head.includes(';')?';':'\t',R=[];let r=[],c='',q=false;
@@ -173,7 +185,9 @@ function cells(s){const head=s.split(/\r?\n/,1)[0],sep=head.includes(',')?',':he
 function parse(s){s=s.replace(/^\ufeff/,'');if(s.includes('\ufffd'))throw oops('Some letters in transactions.csv are damaged. In Excel, save it as "CSV UTF-8" and open it again.');
  const R=cells(s),H=(R[0]||[]).map(x=>x.trim()),at=COLS.map(c=>H.findIndex(h=>h.toLowerCase()===c.toLowerCase())),lost=COLS.filter((c,i)=>at[i]<0);
  if(lost.length)throw oops('This is not your transactions file. Missing columns: '+lost.join(', ')+'.');
- const more=H.map((h,i)=>i).filter(i=>H[i]&&!at.includes(i)),rows=R.slice(1).map((r,i)=>[r,i+2]).filter(([r])=>r.some(x=>x.trim()));
+ const li=H.findIndex(h=>h.toLowerCase()===LIST.toLowerCase()),C=Object.create(null);if(li>=0)for(const r of R.slice(1)){const m=/^'?(.+?) > (.+)$/.exec((r[li]||'').trim());if(m)(C[m[1]]??=[]).includes(m[2])||C[m[1]].push(m[2])}
+ if(!Object.keys(C).length)for(const c in DEF)C[c]=[...DEF[c]];
+ const more=H.map((h,i)=>i).filter(i=>H[i]&&i!==li&&!at.includes(i)),rows=R.slice(1).map((r,i)=>[r,i+2]).filter(([r])=>r.some((x,j)=>j!==li&&x.trim()));
  const sl=rows.map(([r])=>/^(\d{1,2})[\/.-](\d{1,2})[\/.-]\d{2,4}$/.exec((r[at[0]]||'').trim())).filter(Boolean),dm=sl.some(m=>+m[1]>12),md=sl.some(m=>+m[2]>12);
  if(dm&&md)throw oops('transactions.csv mixes day/month and month/day dates. Use dates like 2027-01-31.');
  gen++;const L=rows.map(([r,n],i)=>{const g=k=>(r[at[k]]??'').trim(),bad=w=>oops('Row '+n+' of transactions.csv '+w+' Fix that row, then try again.');
@@ -183,13 +197,14 @@ function parse(s){s=s.replace(/^\ufeff/,'');if(s.includes('\ufffd'))throw oops('
   const c=g(8),s2=g(9);if(!c||!s2)throw bad('has no category or subcategory.');const cat=c+'|'+s2,k=kindOf(cat),inc=k==='income'||k==='opening',a=g(inc?4:3),amt=num(a),fee=num(g(5));
   if(a===''||isNaN(amt))throw bad('needs a number under '+(inc?'Income':'Expense')+'.');if(g(inc?3:4)&&num(g(inc?3:4))!==0)throw bad('has its amount under the wrong column for "'+s2+'".');if(isNaN(fee))throw bad('has a fee I cannot read.');
   const raw=(r[at[10]]??'').replace(/^'(?=[=+\-@])/,'');
-  if(!CATS[c])CATS[c]=[];if(!CATS[c].includes(s2))CATS[c].push(s2);
+  if(!C[c])C[c]=[];if(!C[c].includes(s2))C[c].push(s2);
   return{id:'r'+gen+'-'+i,at:day+'T'+T,k,amt,cat,acc:g(6)||null,to:g(7)||null,fee,note:raw,x:more.map(j=>r[j]??'')}});
- extra=more.map(i=>H[i]);return order(L)}
+ extra=more.map(i=>H[i]);CATS=normal(C);return order(L)}
 const order=L=>{L.sort((a,b)=>a.at<b.at?-1:a.at>b.at?1:0);balances(L);return L};
 const cell=s=>{s=String(s??'');return/[",;\r\n\t]|^\s|\s$/.test(s)?'"'+s.replace(/"/g,'""')+'"':s},text=s=>{s=String(s??'');return cell(/^[=+\-@]/.test(s)?"'"+s:s)};
 const line=t=>{const i=t.k==='income'||t.k==='opening',[c,s]=t.cat.split('|');return[t.at.slice(0,10),t.at.slice(11,16),t.k,i?'':t.amt,i?t.amt:'',t.fee||'',text(t.acc),text(t.to),text(c),text(s),text(t.note),...extra.map((_,j)=>cell(t.x?.[j]))].join(',')};
-const toCsv=L=>[[...COLS,...extra.map(cell)].join(','),...L.map(line)].join('\r\n')+'\r\n';
+const toCsv=(L,C=CATS)=>{const list=Object.keys(C).filter(c=>c!=='Transfer'&&c!=='Start').flatMap(c=>C[c].map(s=>c+' > '+s)),none=','.repeat(COLS.length+extra.length-1);
+ return[[...COLS,...extra.map(cell),LIST].join(','),...Array.from({length:Math.max(L.length,list.length)},(_,i)=>(L[i]?line(L[i]):none)+','+text(list[i]))].join('\r\n')+'\r\n'};
 const count=(L,l)=>L.reduce((n,t)=>n+(line(t)===l),0);
 function change(id,val,known){const run=async()=>{busyAt=Date.now();
  for(let go=0;go<4;go++){const cur=tx.find(t=>t.id===id);if(known&&!cur)throw oops('This entry was changed somewhere else. Close this and open it again.');
@@ -205,7 +220,7 @@ function change(id,val,known){const run=async()=>{busyAt=Date.now();
    if(!val&&was!==undefined&&!row){return}
    if(cur&&!row)throw oops('This entry was changed somewhere else. Close this and open it again.')}}
  throw oops('The file keeps changing somewhere else. Try again in a moment.')};
- const p=queue.then(run).finally(()=>render());queue=p.catch(()=>{});return p}
+ const p=queue.then(run).finally(()=>{fillFc();render()});queue=p.catch(()=>{});return p}
 const saveTx=(t,old)=>change(t.id,t,!!old),put=(mon,id)=>change(id,null,true);
 
 /* t.inc is what an entry adds to income: an opening balance counts by how much it raises the account,
@@ -217,18 +232,20 @@ const noAcc=t=>!t.acc||(t.k==='transfer'&&!t.to);
 function catOptions(first){const g=Object.keys(CATS),o=first==='income'?['Income','Start',...g.filter(x=>x!=='Income'&&x!=='Start')]:first==='transfer'?['Transfer',...g.filter(x=>x!=='Transfer')]:g;
  return o.map(c=>`<optgroup label="${esc(c)}">${CATS[c].map(s=>`<option value="${esc(c+'|'+s)}">${esc(s)}</option>`).join('')}</optgroup>`).join('')}
 
-const HUE={Food:0,Transport:1,Bills:2,Personal:3,Fun:4,'Giving & family':5,'Study & work':6,'Big buys & goals':7,Other:8};
+const SLOT=['Food','Transport','Bills','Personal','Fun','Giving & family','Study & work','Big buys & goals'];let HUE={};
+/* known categories keep their colour; a renamed or new one takes the first free colour, and gray once all eight are used */
+function hues(){const c=Object.keys(CATS).filter(x=>!['Other','Income','Transfer','Start'].includes(x)),free=SLOT.map((x,i)=>i).filter(i=>!c.includes(SLOT[i]));HUE=Object.create(null);for(const x of c){const i=SLOT.indexOf(x);if(i>=0)HUE[x]=i;else if(free.length)HUE[x]=free.shift()}HUE.Other=8}
 const color=c=>c in HUE?`var(--c${HUE[c]})`:c==='Income'?'var(--in)':'var(--mute)';
 const ICON={Food:'M7 3v7a2 2 0 0 1-4 0V3M5 12v9M17 3c-3 2-3 8 0 9v9',Transport:'M5 16V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v9zM5 11h14M8 16v3M16 16v3',Bills:'M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6',Personal:'M12 20s-8-5-8-11a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 6-8 11-8 11z',Fun:'M7 8h10a4 4 0 0 1 4 5l-1 4-4-3H8l-4 3-1-4a4 4 0 0 1 4-5zM8 10v3M6.500 11.500h3M16 11.500h.01','Giving & family':'M4 11h16v9H4zM3 7h18v4H3zM12 7v13M12 7C9 7 7 3 10 3s2 4 2 4 0-4 2-4 1 4-2 4','Study & work':'M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zM12 6v14','Big buys & goals':'M3 4h18v12H3zM8 20h8M12 16v4',Other:'M5 12h.01M12 12h.01M19 12h.01',Income:'M12 4v13M6 11l6 6 6-6M5 21h14',Transfer:'M4 8h15l-4-4M20 16H5l4 4',Start:'M5 21V4h13l-3 4 3 4H5'};
-const icon=c=>`<span class="ic" style="--c:${color(c)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICON[c]||ICON.Other}"/></svg></span>`;
+const icon=c=>`<span class="ic" style="--c:${color(c)}">${ICON[c]?`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICON[c]}"/></svg>`:`<b aria-hidden="true">${esc([...c][0].toUpperCase())}</b>`}</span>`;
 const pc=n=>(Math.round(n*10000)/100).toFixed(2)+'%',lines=t=>t.k==='transfer'&&t.amt>0?2:1;
 const firstMonth=()=>tx.length&&+tx[0].at.slice(0,4)===year?+tx[0].at.slice(5,7)-1:0;
 const spentOf=t=>t.k==='expense'?t.amt:t.k==='transfer'?t.fee:0;
 const prefix=()=>month===null?String(year):year+'-'+p2(month+1);
-const view=()=>location.hash==='#transactions'?'T':'D';
-function show(top){const v=view();$('viewD').hidden=v!=='D';$('viewT').hidden=v!=='T';for(const k of'DT')k===v?$('tab'+k).setAttribute('aria-current','page'):$('tab'+k).removeAttribute('aria-current');if(top)scrollTo(0,0)}
+const view=()=>location.hash==='#transactions'?'T':location.hash==='#categories'?'C':'D';
+function show(top){const v=view();$('viewD').hidden=v!=='D';$('viewT').hidden=v!=='T';$('viewC').hidden=v!=='C';for(const k of'DTC')k===v?$('tab'+k).setAttribute('aria-current','page'):$('tab'+k).removeAttribute('aria-current');if(top)scrollTo(0,0)}
 
-function render(){
+function render(){hues();
  const b=balances(tx),tot=b.Visa+b.Pocket;
  $('visa').textContent=fmt(b.Visa);$('pocket').textContent=fmt(b.Pocket);
  $('total').textContent=fmt(tot);now=new Date();
@@ -238,6 +255,7 @@ function render(){
  $('perT').textContent=month===null?'Your '+year:LONG[month]+' '+year;
  const per=tx.filter(t=>t.at.startsWith(prefix())),sp=per.reduce((s,t)=>s+spentOf(t),0),inc=per.reduce((s,t)=>s+t.inc,0);
  $('rateT').textContent='Savings rate, '+(month===null?year:MON[month]+' '+year);$('rate').textContent=inc>0?pc((inc-sp)/inc):'–';
+ const big=Math.max(inc,sp,1),P=month===null?year:LONG[month]+' '+year;$('vsT').textContent='Income vs. spent, '+P;$('vsI').textContent=fmt(inc);$('vsO').textContent=fmt(sp);$('vsIb').style.width=Math.max(0,inc/big*100)+'%';$('vsOb').style.width=Math.max(0,sp/big*100)+'%';$('vsS').textContent=inc>=sp?'You kept '+fmt(inc-sp)+' EGP':'You spent '+fmt(sp-inc)+' EGP more than your income';catView();
  const na=tx.filter(noAcc).length;$('fix').hidden=!na;$('fixT').textContent=na===1?'1 entry has no account, so it is missing from a balance.':na+' entries have no account, so they are missing from a balance.';
  months(F);breakdown(per,sp);$('latest').innerHTML=tx.length?tx.slice(-6).reverse().map(t=>row(t)).join(''):'<p class="empty">Use the plus button to add your first transaction.</p>';list()}
 function months(F){const n=12-F,M=MON.map(()=>[0,0,0]);for(const t of tx)if(+t.at.slice(0,4)===year){const m=M[+t.at.slice(5,7)-1];m[0]+=t.inc;m[1]+=spentOf(t);m[2]+=lines(t)}
@@ -251,13 +269,13 @@ function months(F){const n=12-F,M=MON.map(()=>[0,0,0]);for(const t of tx)if(+t.a
 function growBars(){move?.from('#bars .plot i',{scaleY:0,duration:.6,ease:'power3.out',stagger:.02,clearProps:'transform'});move?.from('.sb i',{scaleX:0,duration:.6,ease:'power3.out',stagger:.01,clearProps:'transform'})}
 let ringMid='';
 function breakdown(per,sp){const g={},s={};for(const t of per){const a=spentOf(t);if(!a)continue;const k=t.k==='transfer'?'Other|Bank fees':t.cat,c=k.split('|')[0];g[c]=(g[c]||0)+a;s[k]=(s[k]||0)+a}
- const G=Object.entries(g).sort((a,b)=>b[1]-a[1]),S=Object.entries(s).sort((a,b)=>b[1]-a[1]),none='<p class="empty">Nothing spent in this period yet.</p>',pos=[...new Set([...Object.keys(HUE),...Object.keys(g)])].filter(c=>g[c]>0),sum=pos.reduce((x,c)=>x+g[c],0);
+ const G=Object.entries(g).sort((a,b)=>b[1]-a[1]),S=Object.entries(s).sort((a,b)=>b[1]-a[1]),none='<p class="empty">Nothing spent in this period yet.</p>',pos=[...new Set([...Object.keys(HUE).sort((a,b)=>HUE[a]-HUE[b]),...Object.keys(g)])].filter(c=>g[c]>0),sum=pos.reduce((x,c)=>x+g[c],0);
  let a=-Math.PI/2;const pt=(r,x)=>(50+r*Math.cos(x)).toFixed(2)+' '+(50+r*Math.sin(x)).toFixed(2);
  $('ring').innerHTML=pos.map(c=>{const d=Math.min(g[c]/sum*2*Math.PI,2*Math.PI-.0001),b=a+d,l=d>Math.PI?1:0,p=`M${pt(49,a)}A49 49 0 ${l} 1 ${pt(49,b)}L${pt(30,b)}A30 30 0 ${l} 0 ${pt(30,a)}Z`;a=b;return`<path d="${p}" fill="${color(c)}" data-c="${esc(c)}" data-v="${fmt(g[c])}"/>`}).join('')||'<circle cx="50" cy="50" r="39.500" fill="none" stroke="var(--field)" stroke-width="19"/>';
  $('mid').innerHTML=ringMid=`<span>Spent<b>${fmt(sp)}</b>EGP</span>`;
  $('cats').innerHTML=G.length?G.map(([c,v])=>`<button class="li" data-cat="${esc(c)}"><i class="k" style="background:${color(c)}"></i><span>${esc(c)}</span><span>${fmt(v)}</span><small>${Math.round(v/sp*100)}%</small></button>`).join(''):none;
  const top=S[0]?.[1]||1;$('subs').innerHTML=S.length?S.map(([k,v])=>`<button class="sb" data-cat="${esc(k)}"><span>${esc(k.split('|')[1])}</span><u><i style="width:${Math.max(0,v/top*100)}%;background:${color(k.split('|')[0])}"></i></u><span>${fmt(v)}</span><small>${(v/sp*100).toFixed(1)}%</small></button>`).join(''):none}
-function row(t){const[c,s]=t.cat.split('|'),w=noAcc(t),plus=t.k==='income'||(t.k==='expense'&&t.amt<0),name=s==='Other'?'Other income':s;
+function row(t){const[c,s]=t.cat.split('|'),w=noAcc(t),plus=t.k==='income'||(t.k==='expense'&&t.amt<0),name=c==='Income'&&s==='Other'?'Other income':s;
  return`<button class="tx" data-id="${esc(t.id)}" aria-label="Edit ${esc(name)} ${fmt(t.amt)}">${icon(c)}<b dir="auto">${esc(t.note||name)}</b><span class="m c">${esc(name)}</span><span class="m by${w?' warn':''}">${w?'No account':t.k==='transfer'?(t.fee?'Fee '+fmt(t.fee):'Transfer'):esc(t.acc)}</span><span class="a${plus?' in':''}">${plus?'+':t.k==='expense'?'−':''}${fmt(t.k==='expense'?Math.abs(t.amt):t.amt)}</span><span class="ed">Edit</span></button>`}
 function list(){const P=$('fp').value;const ps=[...new Set(tx.map(t=>t.at.slice(0,7)))].reverse(),yy=[...new Set(ps.map(p=>p.slice(0,4)))];
  $('fp').innerHTML='<option value="">All time</option>'+yy.map(y=>`<optgroup label="${esc(y)}"><option value="${esc(y)}">All of ${esc(y)}</option>${ps.filter(p=>p.startsWith(y)).map(p=>`<option value="${esc(p)}">${LONG[+p.slice(5)-1]} ${esc(y)}</option>`).join('')}</optgroup>`).join('');$('fp').value=P;if($('fp').selectedIndex<0)$('fp').value='';
@@ -335,8 +353,8 @@ async function open(st){const r=await st.read(),L=parse(r.text);db=st;tag=r.tag;
  st.open?.().then(pub=>{if(pub)say('This repository is public, so anyone can read your transactions. Change it to private in its GitHub settings.')}).catch(()=>{})}
 function setup(m){loaded=false;db=null;document.body.classList.add('off');$('setup').hidden=false;$('foot').hidden=true;$('setLocal').hidden=!local;$('setHub').hidden=local;setupErr(m||'');
  if(!local&&!$('repo').value)$('repo').value=store.get('repo')||(/^([\w-]+)\.github\.io$/i.exec(location.hostname)?.[1]||'your-name')+'/cashflow-data'}
-async function refresh(){if(!loaded||document.hidden||$('dlg').open||Date.now()-busyAt<12000)return;busyAt=Date.now();
- queue=queue.then(async()=>{const st=db,r=await st.read();if(st!==db||r.tag===tag||$('dlg').open)return;tx=parse(r.text);tag=r.tag;fillFc();render()}).catch(e=>say(e.say||'The file could not be read again. Reload the page.'))}
+async function refresh(){if(!loaded||document.hidden||$('dlg').open||$('cdlg').open||Date.now()-busyAt<12000)return;busyAt=Date.now();
+ queue=queue.then(async()=>{const st=db,r=await st.read();if(st!==db||r.tag===tag||$('dlg').open||$('cdlg').open)return;tx=parse(r.text);tag=r.tag;fillFc();render()}).catch(e=>say(e.say||'The file could not be read again. Reload the page.'))}
 addEventListener('focus',refresh);document.addEventListener('visibilitychange',refresh);
 let saved=null;
 async function useFile(h){setupErr('');try{if(h.requestPermission&&await h.requestPermission({mode:'readwrite'})!=='granted')return setupErr('The page needs permission to edit the file. Press the button again and choose Allow.');await open(fileStore(h));idb('readwrite',s=>s.put(h,'csv')).catch(()=>{})}catch(e){setupErr(e.say||'That file could not be opened.')}}
@@ -350,4 +368,48 @@ async function offerSaved(){if(!local)return;saved=await idb('readonly',s=>s.get
 (async()=>{setup();if(local){await offerSaved();if(saved&&await saved.queryPermission?.({mode:'readwrite'})==='granted')await useFile(saved);return}
  const repo=store.get('repo'),key=store.get('key');if(!repo||!key)return;$('setup').hidden=true;say('Loading your transactions…');
  try{await open(hubStore(repo,key))}catch(e){say('');setup(e.say);if(!e.key)$('key').value=key}})();
+/* categories tab: the list is kept in the "Category list" column of the same file, so a rename and its transactions are saved together */
+let sentCats=[],cm=null;
+function recat(fn){const run=async()=>{busyAt=Date.now();for(let go=0;go<4;go++){const[L,C]=fn(tx,CATS),nx=order([...L]),N=normal(C),s=toCsv(nx,N);
+  try{sentCats.push(s);tag=await db.write(s,tag);tx=nx;CATS=N;sentCats=[];busyAt=Date.now();return}
+  catch(e){if(!e.clash)throw e;const r=await db.read(),old=sentCats.slice(0,-1);tx=parse(r.text);tag=r.tag;if(old.includes(r.text.replace(/^\ufeff/,''))){sentCats=[];return}sentCats=[]}}
+  throw oops('The file keeps changing somewhere else. Try again in a moment.')};
+ const p=queue.then(run).finally(()=>{fillFc();render()});queue=p.catch(()=>{});return p}
+const same=(a,b)=>a.toLowerCase()===b.toLowerCase(),gone=()=>oops('This category was changed somewhere else. Close this and open it again.');
+const copy=C=>{const o=Object.create(null);for(const c in C)o[c]=[...C[c]];return o};
+const swap=(L,from,to)=>L.map(t=>from(t.cat)?{...t,cat:to(t.cat)}:t);
+const opCat={
+ addCat:(c,s)=>(L,C)=>{C=copy(C);if(Object.keys(C).some(x=>same(x,c)))throw oops('You already have a category called '+c+'.');C[c]=[s];return[L,C]},
+ addSub:(c,s)=>(L,C)=>{C=copy(C);if(!C[c])throw gone();if(C[c].some(x=>same(x,s)))throw oops(c+' already has '+s+'.');C[c].push(s);return[L,C]},
+ nameCat:(c,n)=>(L,C)=>{if(!C[c])throw gone();if(Object.keys(C).some(x=>x!==c&&same(x,n)))throw oops('You already have a category called '+n+'.');const o=Object.create(null);for(const x in C)o[x===c?n:x]=[...C[x]];return[swap(L,k=>k.startsWith(c+'|'),k=>n+k.slice(c.length)),o]},
+ editSub:(c,s,c2,n)=>(L,C)=>{C=copy(C);const i=C[c]?.indexOf(s)??-1;if(i<0||!C[c2])throw gone();if(C[c2].some(x=>!(c===c2&&x===s)&&same(x,n)))throw oops(c2+' already has '+n+'.');if(c===c2)C[c][i]=n;else{C[c].splice(i,1);C[c2].push(n)}return[swap(L,k=>k===c+'|'+s,()=>c2+'|'+n),C]},
+ drop:(c,s,to)=>(L,C)=>{C=copy(C);if(!C[c]||(s!==null&&!C[c].includes(s)))throw gone();const hit=s===null?k=>k.startsWith(c+'|'):k=>k===c+'|'+s;if(L.some(t=>hit(t.cat))){if(!to)throw oops('This category now has transactions. Close this and open it again.');const[a,b]=to.split('|');if(!C[a]?.includes(b)||hit(to))throw gone()}
+  if(s===null)delete C[c];else C[c]=C[c].filter(x=>x!==s);return[swap(L,hit,()=>to),C]}};
+const FIX=['Transfer','Start'],spendCats=()=>Object.keys(CATS).filter(c=>c!=='Income'&&!FIX.includes(c)),many=n=>n===1?'1 transaction':n+' transactions';
+const uses=(c,s)=>tx.filter(t=>s===null?t.cat.startsWith(c+'|'):t.cat===c+'|'+s).length;
+function catView(){const n={};for(const t of tx)n[t.cat]=(n[t.cat]||0)+1;
+ $('catGrid').innerHTML=[...spendCats(),'Income'].map(c=>`<div class="card cc"><div class="ch">${icon(c)}<h3 dir="auto">${esc(c)}</h3>${c==='Income'||c==='Other'?'':`<button class="btn" data-c="${esc(c)}" data-do="cat" aria-label="Edit category ${esc(c)}">Edit</button>`}</div>${CATS[c].map(s=>c==='Other'&&s==='Bank fees'?`<p class="cs"><span>${esc(s)}</span><small>Used for transfer fees</small></p>`:`<button class="cs" data-c="${esc(c)}" data-s="${esc(s)}" data-do="sub" aria-label="Edit ${esc(s)}"><span dir="auto">${esc(s)}</span><small>${n[c+'|'+s]||0}</small><em>Edit</em></button>`).join('')}<button class="btn as" data-c="${esc(c)}" data-do="add">Add subcategory</button></div>`).join('')}
+const cFail=m=>{$('cErr').textContent=m;$('cErr').hidden=!m},cBusy=b=>{$('cSave').disabled=$('cDel').disabled=b};
+function openCat(m){cm=m;cFail('');cBusy(false);const n=m.do==='cat'||m.do==='sub'||m.do==='drop'?uses(m.c,m.s??null):0,drop=m.do==='drop';
+ $('cT').textContent={new:'New category',add:'New subcategory in '+m.c,cat:'Edit category',sub:'Edit subcategory'}[m.do]||'Remove '+(m.s??m.c)+'?';
+ $('cNameF').hidden=!['new','cat'].includes(m.do);$('sNameF').hidden=!['new','add','sub'].includes(m.do);$('sNameL').textContent=m.do==='new'?'First subcategory':'Subcategory name';
+ $('cName').value=m.do==='cat'?m.c:'';$('sName').value=m.do==='sub'?m.s:'';
+ $('inF').hidden=m.do!=='sub'||m.c==='Income';$('inC').innerHTML=spendCats().map(c=>`<option>${esc(c)}</option>`).join('');$('inC').value=m.c||'';
+ $('toF').hidden=!drop||!n;$('toL').textContent='Move its '+many(n)+' to';
+ if(drop){const g=m.c==='Income'?['Income']:spendCats();$('toC').innerHTML='<option value="">Choose a subcategory</option>'+g.map(c=>[c,CATS[c].filter(s=>!(c===m.c&&(m.s===null||s===m.s)))]).filter(([,s])=>s.length).map(([c,s])=>`<optgroup label="${esc(c)}">${s.map(x=>`<option value="${esc(c+'|'+x)}">${esc(x)}</option>`).join('')}</optgroup>`).join('')}
+ const last=m.do==='sub'&&m.c==='Income'&&CATS.Income.length<2;
+ const h=drop?(n?'No transaction is deleted. They only change category.':'No transactions use it.')+(m.s!==null&&CATS[m.c].length<2?' This is the last subcategory, so '+m.c+' is removed too.':''):n?'Saving also updates '+(n===1?'the 1 transaction that uses it.':'the '+n+' transactions that use it.'):'';$('cHint').textContent=h;$('cHint').hidden=!h;
+ $('cSave').textContent=drop?'Remove':m.do==='new'||m.do==='add'?'Add':'Save';$('cDel').hidden=!['cat','sub'].includes(m.do)||last;
+ if(!$('cdlg').open)$('cdlg').showModal();(drop?(n?$('toC'):$('cSave')):$('cNameF').hidden?$('sName'):$('cName')).focus()}
+const clean=(i,w)=>{const v=$(i).value.trim().replace(/\s+/g,' ');const e=!v?'Write a name for the '+w+'.':v.length>40?'Keep the name under 40 letters.':/[|>]/.test(v)?'The name cannot contain | or >.':'';if(e){cFail(e);$(i).focus();return null}return v};
+$('cform').onsubmit=async e=>{e.preventDefault();if($('cSave').disabled)return;cFail('');const m=cm;let op,msg='Changes saved';
+ if(m.do==='new'){const c=clean('cName','category');if(!c)return;const s=clean('sName','first subcategory');if(!s)return;op=opCat.addCat(c,s);msg=c+' added'}
+ else if(m.do==='add'){const s=clean('sName','subcategory');if(!s)return;op=opCat.addSub(m.c,s);msg=s+' added'}
+ else if(m.do==='cat'){const c=clean('cName','category');if(!c)return;if(c===m.c)return $('cdlg').close();op=opCat.nameCat(m.c,c)}
+ else if(m.do==='sub'){const s=clean('sName','subcategory');if(!s)return;const c=m.c==='Income'?m.c:$('inC').value;if(c===m.c&&s===m.s)return $('cdlg').close();op=opCat.editSub(m.c,m.s,c,s)}
+ else{const to=$('toF').hidden?'':$('toC').value;if(!$('toF').hidden&&!to){cFail('Choose where its transactions should go.');return $('toC').focus()}op=opCat.drop(m.c,m.s,to);msg=(m.s??m.c)+' removed'}
+ cBusy(true);const t=$('cSave').textContent;$('cSave').textContent='Saving…';try{await recat(op);$('cdlg').close();toast(msg)}catch(x){cFail(x?.say||'This was not saved. Try again.')}finally{cBusy(false);$('cSave').textContent=t}};
+$('cDel').onclick=()=>openCat({do:'drop',c:cm.c,s:cm.do==='cat'?null:cm.s});$('cClose').onclick=()=>$('cdlg').close();$('addCat').onclick=()=>openCat({do:'new'});
+$('catGrid').onclick=e=>{const b=e.target.closest('[data-do]');if(b)openCat({do:b.dataset.do,c:b.dataset.c,s:b.dataset.s??null})};
+
 }</script></body></html>
